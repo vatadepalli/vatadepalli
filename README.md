@@ -1,4 +1,4 @@
-# Aditya Tadepalli
+# Vijaya Aditya Tadepalli
 
 **Staff Software Engineer, AI Research & Development at [Pattern](https://pattern.com)** · Pune, India
 
