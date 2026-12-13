@@ -23,7 +23,7 @@ I take generative AI from prototype to reliable, cost-efficient production: agen
 - **Image generation and computer vision**: diffusion and image-editing models on ComfyUI, LoRA fine-tuning, inpainting and outpainting, segmentation, OCR, vision-LLM quality audits
 - **Model serving and GPU inference**: self-hosted open-weight LLMs on vLLM (Qwen, Gemma) with FP8 weights, prefix and KV caching and guided decoding; throughput and cost benchmarks on H200-class GPUs; embedding-model workers; GPU autoscaling on RunPod and ECS
 - **Evaluation and cost**: gold sets and benchmarks, tracing and evals with Opik, decision-model voting, prompt caching, model tiering
-- **Data and platform**: Airflow, Snowflake and DuckDB; data lakes on S3, Parquet and Iceberg with Athena and Glue; multi-account AWS, Terraform and CI/CD
+- **Data and platform**: self-hosted Airflow on ECS Fargate that I deployed, run and scale (Celery workers autoscaled on queue depth), Snowflake and DuckDB; data lakes on S3, Parquet and Iceberg with Athena and Glue; multi-account AWS, Terraform and CI/CD
 - **Technical leadership**: reference architectures, LLM-gateway and evaluation standards, and platform tooling adopted by peer teams
 
 ### Background
